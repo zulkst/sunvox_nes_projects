@@ -1,0 +1,17 @@
+*Mega Man 3* (*Rockman 3: Dr. Wily no Saigo!*), released by **Capcom** on September 28, 1990, features one of the most sophisticated soundtracks in the entire 8-bit era. Co-composed by **Yasuaki Fujita (Bun Bun)** 
+
+
+
+
+A new analysis after I remade this in sunvox.
+
+
+| Metric                   | Target Specification                    | Measured Value                          | Compliance Status           |
+| :----------------------- | :-------------------------------------- | :-------------------------------------- | :-------------------------- |
+| **Duration**             | 58.667 s (3,520 lines @ 150 BPM, TPL=1) | 58.667 s (2,587,200 samples @ 44.1 kHz) | **EXACT MATCH**             |
+| **Peak Amplitude**       | $\le 0.0\text{ dBFS}$ (Zero clipping)   | 0.4331 (-7.27 dBFS)                     | **PASS** (7.27 dB Headroom) |
+| **Global RMS Energy**    | Authentic dynamic range                 | 0.1177 (-18.58 dBFS)                    | **PASS**                    |
+| **5-Second Opening RMS** | $> 0.05$ (Energy Gate Rule)             | **0.0938 (-20.56 dBFS)**                | **PASS (GATE PASSED)**      |
+| **Crest Factor**         | Authentic NES Dynamics (10–18 dB)       | 11.31 dB                                | **OPTIMAL**                 |
+| **DC Bias Offset**       | $\approx 0.0000$ (37 Hz HPF filtered)   | -0.000000                               | **CLEAN**                   |
+| **Clipping Count**       | Exactly 0 sample overshoots             | 0 events                                | **100% DISTORTION-FREE**    |
